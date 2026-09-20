@@ -1,0 +1,889 @@
+{
+    "version": 1,
+    "channels": {
+        "alfa": {
+            "allcalidad": {
+                "id": "allcalidad",
+                "name": "AllCalidad",
+                "channel": "allcalidad",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxOClBbGZhLUFsbENhbGlkYWQiLCJjaGFubmVsIjoiYWxsY2FsaWRhZCIsImV4dHJhIjoibW92aWVzIiwiZmFuYXJ0IjoiIiwiaW5mb0xhYmVscyI6e30sInBsb3QiOiIiLCJzZWFyY2hfdHlwZSI6Im1vdmllIiwiY190eXBlIjoic2VhcmNoIiwidGh1bWJuYWlsIjoiIiwidGl0bGUiOiJCdXNjYXIifQ==&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "allpeliculas": {
+                "id": "allpeliculas",
+                "name": "AllPeliculas",
+                "channel": "allpeliculas",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigyMClBbGZhLUFsbFBlbGljdWxhcyIsImNoYW5uZWwiOiJhbGxwZWxpY3VsYXMiLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "cinemundo": {
+                "id": "cinemundo",
+                "name": "CineMundo",
+                "channel": "cinemundo",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxNClBbGZhLUNpbmVNdW5kbyIsImNoYW5uZWwiOiJjaW5lbXVuZG8iLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "cinecalidad": {
+                "id": "cinecalidad",
+                "name": "Cinecalidad",
+                "channel": "cinecalidad",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxNylBbGZhLUNpbmVjYWxpZGFkIiwiY2hhbm5lbCI6ImNpbmVjYWxpZGFkIiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "cuevana2": {
+                "id": "cuevana2",
+                "name": "Cuevana2",
+                "channel": "cuevana2",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigyKUFsZmEtQ3VldmFuYTIiLCJjaGFubmVsIjoiY3VldmFuYTIiLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "elitetorrent": {
+                "id": "elitetorrent",
+                "name": "Elitetorrent",
+                "channel": "elitetorrent",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.alfa/?channel=elitetorrent&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "flizzmovies": {
+                "id": "flizzmovies",
+                "name": "FlizzMovies",
+                "channel": "flizzmovies",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigyMilBbGZhLUZsaXp6TW92aWVzIiwiY2hhbm5lbCI6ImZsaXp6bW92aWVzIiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "genteclic": {
+                "id": "genteclic",
+                "name": "GenteClic",
+                "channel": "genteclic",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxMSlBbGZhLUdlbnRlQ2xpYyIsImNoYW5uZWwiOiJnZW50ZWNsaWMiLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "gnula": {
+                "id": "gnula",
+                "name": "Gnula",
+                "channel": "gnula",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxMilBbGZhLUdudWxhIiwiY2hhbm5lbCI6ImdudWxhIiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "grantorrent": {
+                "id": "grantorrent",
+                "name": "GranTorrent",
+                "channel": "grantorrent",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigyNClBbGZhLUdyYW5Ub3JyZW50IiwiY2hhbm5lbCI6ImdyYW50b3JyZW50IiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "hacktorrent": {
+                "id": "hacktorrent",
+                "name": "Hacktorrent",
+                "channel": "hacktorrent",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IiIsImNoYW5uZWwiOiJoYWNrdG9ycmVudCIsImV4dHJhIjoiIiwiZmFuYXJ0IjoiIiwiaW5mb0xhYmVscyI6e30sInBsb3QiOiIiLCJzZWFyY2hfdHlwZSI6Im1vdmllIiwiY190eXBlIjoic2VhcmNoIiwidGh1bWJuYWlsIjoiQzpcXFVzZXJzXFxLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYWxmYVxccmVzb3VyY2VzXFxtZWRpYVxcdGhlbWVzXFxkZWZhdWx0XFx0aHVtYl9zZWFyY2gucG5nIiwidGl0bGUiOiJCdXNjYXIuLi4ifQ==&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "hdfull": {
+                "id": "hdfull",
+                "name": "HdFull",
+                "channel": "hdfull",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6Iig0KUFsZmEtSGRGdWxsIiwiY2hhbm5lbCI6ImhkZnVsbCIsImV4dHJhIjoibW92aWVzIiwiZmFuYXJ0IjoiIiwiaW5mb0xhYmVscyI6e30sInBsb3QiOiIiLCJzZWFyY2hfdHlwZSI6Im1vdmllIiwiY190eXBlIjoic2VhcmNoIiwidGh1bWJuYWlsIjoiIiwidGl0bGUiOiJCdXNjYXIifQ==&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "homecine": {
+                "id": "homecine",
+                "name": "HomeCine",
+                "channel": "homecine",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6Iig4KUFsZmEtSG9tZUNpbmUiLCJjaGFubmVsIjoiaG9tZWNpbmUiLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "lamovie": {
+                "id": "lamovie",
+                "name": "LaMovie",
+                "channel": "lamovie",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxKUFsZmEtTGFNb3ZpZSIsImNoYW5uZWwiOiJsYW1vdmllIiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "mitorrent": {
+                "id": "mitorrent",
+                "name": "MiTorrent",
+                "channel": "mitorrent",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigyMylBbGZhLU1pVG9ycmVudCIsImNoYW5uZWwiOiJtaXRvcnJlbnQiLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "peliculasflix": {
+                "id": "peliculasflix",
+                "name": "PeliculasFlix",
+                "channel": "peliculasflix",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxOSlBbGZhLVBlbGljdWxhc0ZsaXgiLCJjaGFubmVsIjoicGVsaWN1bGFzZmxpeCIsImV4dHJhIjoibW92aWVzIiwiZmFuYXJ0IjoiIiwiaW5mb0xhYmVscyI6e30sInBsb3QiOiIiLCJzZWFyY2hfdHlwZSI6Im1vdmllIiwiY190eXBlIjoic2VhcmNoIiwidGh1bWJuYWlsIjoiIiwidGl0bGUiOiJCdXNjYXIifQ==&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "pelis182": {
+                "id": "pelis182",
+                "name": "Pelis182",
+                "channel": "pelis182",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.alfa/?channel=pelis182&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "pelisforte": {
+                "id": "pelisforte",
+                "name": "PelisForte",
+                "channel": "pelisforte",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6Iig5KUFsZmEtUGVsaXNGb3J0ZSIsImNoYW5uZWwiOiJwZWxpc2ZvcnRlIiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "pelispedia": {
+                "id": "pelispedia",
+                "name": "PelisPedia",
+                "channel": "pelispedia",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigxMClBbGZhLVBlbGlzUGVkaWEiLCJjaGFubmVsIjoicGVsaXNwZWRpYSIsImV4dHJhIjoibW92aWVzIiwiZmFuYXJ0IjoiIiwiaW5mb0xhYmVscyI6e30sInBsb3QiOiIiLCJzZWFyY2hfdHlwZSI6Im1vdmllIiwiY190eXBlIjoic2VhcmNoIiwidGh1bWJuYWlsIjoiIiwidGl0bGUiOiJCdXNjYXIifQ==&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "pelispanda": {
+                "id": "pelispanda",
+                "name": "Pelispanda",
+                "channel": "pelispanda",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.alfa/?channel=pelispanda&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "planb": {
+                "id": "planb",
+                "name": "PlanB",
+                "channel": "planb",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?action=search_direct&channel=planb&title={es-MX_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "poseidonhd": {
+                "id": "poseidonhd",
+                "name": "PoseidonHd",
+                "channel": "poseidonhd",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigyMSlBbGZhLVBvc2VpZG9uSGQiLCJjaGFubmVsIjoicG9zZWlkb25oZCIsImV4dHJhIjoibW92aWVzIiwiZmFuYXJ0IjoiIiwiaW5mb0xhYmVscyI6e30sInBsb3QiOiIiLCJzZWFyY2hfdHlwZSI6Im1vdmllIiwiY190eXBlIjoic2VhcmNoIiwidGh1bWJuYWlsIjoiIiwidGl0bGUiOiJCdXNjYXIifQ==&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "sololatino": {
+                "id": "sololatino",
+                "name": "SoloLatino",
+                "channel": "sololatino",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6IigzKUFsZmEtU29sb0xhdGlubyIsImNoYW5uZWwiOiJzb2xvbGF0aW5vIiwiZXh0cmEiOiJtb3ZpZXMiLCJmYW5hcnQiOiIiLCJpbmZvTGFiZWxzIjp7fSwicGxvdCI6IiIsInNlYXJjaF90eXBlIjoibW92aWUiLCJjX3R5cGUiOiJzZWFyY2giLCJ0aHVtYm5haWwiOiIiLCJ0aXRsZSI6IkJ1c2NhciJ9&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "ultrapelis": {
+                "id": "ultrapelis",
+                "name": "UltraPelis",
+                "channel": "ultrapelishd",
+                "engine": "alfa",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.alfa.bridge.multi/?url=plugin://plugin.video.alfa/?eyJhY3Rpb24iOiJzZWFyY2giLCJjYXRlZ29yeSI6Iig1KUFsZmEtVWx0cmFQZWxpcyIsImNoYW5uZWwiOiJ1bHRyYXBlbGlzaGQiLCJleHRyYSI6Im1vdmllcyIsImZhbmFydCI6IiIsImluZm9MYWJlbHMiOnt9LCJwbG90IjoiIiwic2VhcmNoX3R5cGUiOiJtb3ZpZSIsImNfdHlwZSI6InNlYXJjaCIsInRodW1ibmFpbCI6IiIsInRpdGxlIjoiQnVzY2FyIn0=&title={es-MX_title}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline={tagline}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}&director={director}&year={year}&title_en={en_title}&title_orig={originaltitle}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            }
+        },
+        "balandro": {
+            "areshd": {
+                "id": "areshd",
+                "name": "Areshd",
+                "channel": "areshd",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=areshd&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=areshd&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title={showname}&tmdb={tmdb}&imdb={imdb}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "cinemundo": {
+                "id": "cinemundo",
+                "name": "CineMundo",
+                "channel": "cinemundo",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkNpbmVNdW5kbyIsCiAgICAiY2hhbm5lbCI6ICJjaW5lbXVuZG8iLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdUGVsw61jdWxhcyBjbMOhc2ljYXMgeSBjaW5lIGluZGVwZW5kaWVudGUuIiwKICAgICJzZWFyY2hfdHlwZSI6ICJtb3ZpZSIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXGNpbmVtdW5kby5qcGciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXNjYXIgcGVsw61jdWxhIC4uLlsvQ09MT1JdIgp9&title={originaltitle}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "cinecalidad": {
+                "id": "cinecalidad",
+                "name": "Cinecalidad",
+                "channel": "cinecalidad",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=cinecalidad&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "cinecalidadla": {
+                "id": "cinecalidadla",
+                "name": "Cinecalidadla",
+                "channel": "cinecalidadla",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=cinecalidadla&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "cuevana2": {
+                "id": "cuevana2",
+                "name": "Cuevana2",
+                "channel": "cuevana2",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkN1ZXZhbmEyIiwKICAgICJjaGFubmVsIjogImN1ZXZhbmEyIiwKICAgICJleHRyYSI6ICJtb3ZpZXMiLAogICAgImZhbmFydCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxBcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xcZmFuYXJ0LmpwZyIsCiAgICAiaW5mb0xhYmVscyI6IHt9LAogICAgInBsb3QiOiAiW0Nhc3RlbGxhbm8sIExhdGlubywgVm9zZV1bQ1JdW0NSXVBlbMOtY3VsYXMgcG9yIGfDqW5lcm9zLiBQdWVkZSByZXF1ZXJpciBlbCB1c28gZGUgcHJveGllcyBlbiBmdW5jacOzbiBkZWwgcGHDrXMvb3BlcmFkb3JhIGRlc2RlIGVsIHF1ZSBzZSBhY2NlZGUuIiwKICAgICJzZWFyY2hfdHlwZSI6ICJtb3ZpZSIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXGN1ZXZhbmEyLmpwZyIsCiAgICAidGl0bGUiOiAiW0NPTE9SIGRlZXBza3libHVlXUJ1c2NhciBwZWzDrWN1bGEgLi4uWy9DT0xPUl0iCn0%3D&title={originaltitle}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkN1ZXZhbmEyIiwKICAgICJjaGFubmVsIjogImN1ZXZhbmEyIiwKICAgICJleHRyYSI6ICJ0dnNob3dzIiwKICAgICJmYW5hcnQiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXGZhbmFydC5qcGciLAogICAgImluZm9MYWJlbHMiOiB7fSwKICAgICJwbG90IjogIltDYXN0ZWxsYW5vLCBMYXRpbm8sIFZvc2VdW0NSXVtDUl1QZWzDrWN1bGFzIHBvciBnw6luZXJvcy4gUHVlZGUgcmVxdWVyaXIgZWwgdXNvIGRlIHByb3hpZXMgZW4gZnVuY2nDs24gZGVsIHBhw61zL29wZXJhZG9yYSBkZXNkZSBlbCBxdWUgc2UgYWNjZWRlLiIsCiAgICAic2VhcmNoX3R5cGUiOiAidHZzaG93IiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcY3VldmFuYTIuanBnIiwKICAgICJ0aXRsZSI6ICJbQ09MT1IgaG90cGlua11CdXNjYXIgc2VyaWUgLi4uWy9DT0xPUl0iCn0%3D&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "genteclic": {
+                "id": "genteclic",
+                "name": "GenteClic",
+                "channel": "genteclic",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkdlbnRlQ2xpYyIsCiAgICAiY2hhbm5lbCI6ICJnZW50ZWNsaWMiLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdQ2luZSBjbMOhc2ljbyB5IG1vZGVybm8uIFBlbMOtY2VsYXMgcG9yIGfDqW5lcm9zIiwKICAgICJzZWFyY2hfdHlwZSI6ICJtb3ZpZSIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXGdlbnRlY2xpYy5wbmciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXNjYXIgcGVsw61jdWxhIC4uLlsvQ09MT1JdIgp9&title={es-MX_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "gnulatv": {
+                "id": "gnulatv",
+                "name": "Gnulatv",
+                "channel": "gnulatv",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=gnulatv&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "hacktorrent": {
+                "id": "hacktorrent",
+                "name": "Hacktorrent",
+                "channel": "hacktorrent",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=hacktorrent&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=hacktorrent&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title={showname}&tmdb={tmdb}&imdb={imdb}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "hdfull": {
+                "id": "hdfull",
+                "name": "HdFull",
+                "channel": "hdfull",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkhkRnVsbCIsCiAgICAiY2hhbm5lbCI6ICJoZGZ1bGwiLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlLCBWT11bQ1JdW0NSXVBlbMOtY2VsYXMgcG9yIGfDqW5lcm9zLiBTZXJpZXMgcG9yIEfDqW5lcm9zLiBDYXRlZ29yw61hIE5vdmVsYXMuIERpc3BvbmUgZGUgdmFyaW9zIHBvc2libGVzIGRvbWluaW9zLiBQdWVkZSByZXF1ZXJpciBlbCB1c28gZGUgcHJveGllcyBlbiBmdW5jacOzbiBkZWwgcGHDrXMvb3BlcmFkb3JhIGRlc2RlIGVsIHF1ZSBzZSBhY2NlZGUuIiwKICAgICJzZWFyY2hfdHlwZSI6ICJtb3ZpZSIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2VvZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXGhkZnVsbC5wbmciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXVzZGFyIHBlbMOtY3VsYSAuLi5bL0NPTE9SXSJ9&title={en_title}&year={year}&is_last=true&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkhkRnVsbCIsCiAgICAiY2hhbm5lbCI6ICJoZGZ1bGwiLAogICAgImV4dHJhIjogInR2c2hvd3MiLAogICAgImZhbmFydCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxBcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xcZmFuYXJ0LmpwZyIsCiAgICAiaW5mb0xhYmVscyI6IHt9LAogICAgInBsb3QiOiAiW0Nhc3RlbGxhbm8sIExhdGlubywgVm9zZSwgVk9dW0NSXVtDUl1QZWzDrWN1bGFzIHBvciBnw6luZXJvcy4gU2VyaWVzIHBvciBHw6luZXJvcy4gQ2F0ZWdvcsOtYSBOb3ZlbGFzLiBEaXNwb25lIGRlIHZhcmlvcyBwb3NpYmxlcyBkb21pbmlvcy4gUHVlZGUgcmVxdWVyaXIgZWwgdXNvIGRlIHByb3hpZXMgZW4gZnVuY2nDs24gZGVsIHBhw61zL29wZXJhZG9yYSBkZXNkZSBlbCBxdWUgc2UgYWNjZWRlLiIsCiAgICAic2VhcmNoX3R5cGUiOiAidHZzaG93IiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcaGRmdWxsLnBuZyIsCiAgICAidGl0bGUiOiAiW0NPTE9SIGhvdHBpbmtdQnVzY2FyIHNlcmllIC4uLlsvQ09MT1JdIgp9&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "homecine": {
+                "id": "homecine",
+                "name": "HomeCine",
+                "channel": "homecine",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkhvbWVDaW5lIiwKICAgICJjaGFubmVsIjogImhvbWVjaW5lIiwKICAgICJleHRyYSI6ICJtb3ZpZXMiLAogICAgImZhbmFydCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxBcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xcZmFuYXJ0LmpwZyIsCiAgICAiaW5mb0xhYmVscyI6IHt9LAogICAgInBsb3QiOiAiW0Nhc3RlbGxhbm8sIExhdGlubywgVm9zZV1bQ1JdW0NSXVBlbMOtY3VsYXMgcG9yIGfDqW5lcm9zLCBhw7FvcyB5IHBhw61zZXMuIFNlcmllcyBwb3IgR8OpbmVyb3MuIFB1ZWRlIHJlcXVlcmlyIGVsIHVzbyBkZSBwcm94aWVzIGVuIGZ1bmNpw7NuIGRlbCBwYcOtcy9vcGVyYWRvcmEgZGVzZGUgZWwgcXVlIHNlIGFjY2VkZS4iLAogICAgInNlYXJjaF90eXBlIjogIm1vdmllIiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcaG9tZWNpbmUuanBnIiwKICAgICJ0aXRsZSI6ICJbQ09MT1IgZGVlcHNreWJsdWVdQnVzY2FyIHBlbMOtY3VsYSAuLi5bL0NPTE9SXSIKfQ%3D%3D&title={es-ES_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkhvbWVDaW5lIiwKICAgICJjaGFubmVsIjogImhvbWVjaW5lIiwKICAgICJleHRyYSI6ICJ0dnNob3dzIiwKICAgICJmYW5hcnQiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXGZhbmFydC5qcGciLAogICAgImluZm9MYWJlbHMiOiB7fSwKICAgICJwbG90IjogIltDYXN0ZWxsYW5vLCBMYXRpbm8sIFZvc2VdW0NSXVtDUl1QZWzDrWN1bGFzIHBvciBnw6luZXJvcywgYcOxb3MgeSBwYcOtc2VzLiBTZXJpZXMgcG9yIEfDqW5lcm9zLiBQdWVkZSByZXF1ZXJpciBlbCB1c28gZGUgcHJveGllcyBlbiBmdW5jacOzbiBkZWwgcGHDrXMvb3BlcmFkb3JhIGRlc2RlIGVsIHF1ZSBzZSBhY2NlZGUuIiwKICAgICJzZWFyY2hfdHlwZSI6ICJ0dnNob3ciLAogICAgInRodW1ibmFpbCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxhcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xccmVzb3VyY2VzXFxtZWRpYVxcY2hhbm5lbHNcXHRodW1iXFxob21lY2luZS5qcGciLAogICAgInRpdGxlIjogIltDT0xPUiBob3RwaW5rXUJ1c2NhciBzZXJpZSAuLi5bL0NPTE9SXSIKfQ%3D%3D&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "lamovie": {
+                "id": "lamovie",
+                "name": "LaMovie",
+                "channel": "lamovie",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkxhTW92aWUiLAogICAgImNoYW5uZWwiOiAibGFtb3ZpZSIsCiAgICAiZXh0cmEiOiAibW92aWVzIiwKICAgICJmYW5hcnQiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXGZhbmFydC5qcGciLAogICAgImluZm9MYWJlbHMiOiB7fSwKICAgICJwbG90IjogIltDYXN0ZWxsYW5vLCBMYXRpbm8sIFZvc2VdW0NSXVtDUl1DYW5hbCBjb24gZW5sYWNlcyBTdHJlYW1pbmcgeSBUb3JyZW50LiBQZWzDrWN1bGFzIHBvciBnw6luZXJvcy4gU2VyaWVzIHBvciBHw6luZXJvcy4iLAogICAgInNlYXJjaF90eXBlIjogIm1vdmllIiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcbGFtb3ZpZS5qcGciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXNjYXIgcGVsw61jdWxhIC4uLlsvQ09MT1JdIgp9&title={es-MX_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIkxhTW92aWUiLAogICAgImNoYW5uZWwiOiAibGFtb3ZpZSIsCiAgICAiZXh0cmEiOiAidHZzaG93cyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdQ2FuYWwgY29uIGVubGFjZXMgU3RyZWFtaW5nIHkgVG9ycmVudC4gUGVsw61jdWxhcyBwb3IgZ8OpbmVyb3MuIFNlcmllcyBwb3IgR8OpbmVyby4iLAogICAgInNlYXJjaF90eXBlIjogInR2c2hvdyIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXGxhbW92aWUuanBnIiwKICAgICJ0aXRsZSI6ICJbQ09MT1IgaG90cGlua11CdXNjYXIgc2VyaWUgLi4uWy9DT0xPUl0iCn0%3D&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "pelisforte": {
+                "id": "pelisforte",
+                "name": "PelisForte",
+                "channel": "pelisforte",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlBlbGlzRm9ydGUiLAogICAgImNoYW5uZWwiOiAicGVsaXNmb3J0ZSIsCiAgICAiZXh0cmEiOiAibW92aWVzIiwKICAgICJmYW5hcnQiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXGZhbmFydC5qcGciLAogICAgImluZm9MYWJlbHMiOiB7fSwKICAgICJwbG90IjogIltDYXN0ZWxsYW5vLCBMYXRpbm8sIFZvc2VdW0NSXVtDUl1QZWzDrWN1bGFzIHBvciBpZGlvbWFzLCBnw6luZXJvcyB5IGHDsW8uIFB1ZWRlIHJlcXVlcmlyIGVsIHVzbyBkZSBwcm94aWVzIGVuIGZ1bmNpw7NuIGRlbCBwYcOtcy9vcGVyYWRvcmEgZGVzZGUgZWwgcXVlIHNlIGFjY2VkZS4iLAogICAgInNlYXJjaF90eXBlIjogIm1vdmllIiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxccGVsaXNmb3J0ZS5wbmciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXNjYXIgcGVsw61jdWxhIC4uLlsvQ09MT1JdIgp9&title={en_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "pelispediais": {
+                "id": "pelispediais",
+                "name": "PelisPediaIs",
+                "channel": "pelispediais",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlBlbGlzUGVkaWFJcyIsCiAgICAiY2hhbm5lbCI6ICJwZWxpc3BlZGlhaXMiLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdUGVsw61jdWxhcyBwb3IgZ8OpbmVyb3MuIFNlcmllcyBwb3IgR8OpbmVyb3MuIFB1ZWRlIHJlcXVlcmlyIGVsIHVzbyBkZSBwcm94aWVzIGVuIGZ1bmNpw7NuIGRlbCBwYcOtcy9vcGVyYWRvcmEgZGVzZGUgZWwgcXVlIHNlIGFjY2VkZS4iLAogICAgInNlYXJjaF90eXBlIjogIm1vdmllIiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxccGVsaXNwZWRpYWlzLmpwZyIsCiAgICAidGl0bGUiOiAiW0NPTE9SIGRlZXBza3libHVlXUJ1c2NhciBwZWzDrWN1bGEgLi4uWy9DT0xPUl0iCn0%3D&title={en_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlBlbGlzUGVkaWFJcyIsCiAgICAiY2hhbm5lbCI6ICJwZWxpc3BlZGlhaXMiLAogICAgImV4dHJhIjogInR2c2hvd3MiLAogICAgImZhbmFydCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxBcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xcZmFuYXJ0LmpwZyIsCiAgICAiaW5mb0xhYmVscyI6IHt9LAogICAgInBsb3QiOiAiW0Nhc3RlbGxhbm8sIExhdGlubywgVm9zZV1bQ1JdW0NSXVBlbMOtY3VsYXMgcG9yIGfDqW5lcm9zLiBTZXJpZXMgcG9yIEfDqW5lcm9zLiBQdWVkZSByZXF1ZXJpciBlbCB1c28gZGUgcHJveGllcyBlbiBmdW5jacOzbiBkZWwgcGHDrXMvb3BlcmFkb3JhIGRlc2RlIGVsIHF1ZSBzZSBhY2NlZGUuIiwKICAgICJzZWFyY2hfdHlwZSI6ICJ0dnNob3ciLAogICAgInRodW1ibmFpbCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxhcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xccmVzb3VyY2VzXFxtZWRpYVxcY2hhbm5lbHNcXHRodW1iXFxwZWxpc3BlZGlhaXMuanBnIiwKICAgICJ0aXRsZSI6ICJbQ09MT1IgaG90cGlua11CdXNjYXIgc2VyaWUgLi4uWy9DT0xPUl0iCn0%3D&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "pelispanda": {
+                "id": "pelispanda",
+                "name": "Pelispanda",
+                "channel": "pelispanda",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=pelispanda&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=pelispanda&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title={showname}&tmdb={tmdb}&imdb={imdb}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "plushd": {
+                "id": "plushd",
+                "name": "PlusHd",
+                "channel": "plushd",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlBsdXNIZCIsCiAgICAiY2hhbm5lbCI6ICJwbHVzaGQiLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdUGVsw61jdWxhcyBwb3IgZ8OpbmVyb3MgeSBhw7Fvcy4gU2VyaWVzIHBvciBHw6luZXJvcy4gUHVlZGUgcmVxdWVyaXIgZWwgdXNvIGRlIHByb3hpZXMgZW4gZnVuY2nDs24gZGVsIHBhw61zL29wZXJhZG9yYSBkZXNkZSBlbCBxdWUgc2UgYWNjZWRlLiIsCiAgICAic2VhcmNoX3R5cGUiOiAibW92aWUiLAogICAgInRodW1ibmFpbCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxBcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xccmVzb3VyY2VzXFxtZWRpYVxcY2hhbm5lbHNcXHRodW1iXFxwbHVzaGQuanBnIiwKICAgICJ0aXRsZSI6ICJbQ09MT1IgZGVlcHNreWJsdWVdQnVzY2FyIHBlbMOtY3VsYSAuLi5bL0NPTE9SXSIKfQ%3D%3D&title={es-MX_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "poseidonhd2": {
+                "id": "poseidonhd2",
+                "name": "Poseidonhd2",
+                "channel": "poseidonhd2",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=poseidonhd2&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "repelishd": {
+                "id": "repelishd",
+                "name": "Repelishd",
+                "channel": "repelishd",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.bridge.multi/?url=plugin://plugin.video.balandro/?channel=repelishd&title={title}&title_es={es-ES_title}&title_lat={es-MX_title}&title_en={en_title}&title_orig={originaltitle}&tmdb={tmdb}&imdb={imdb}&year={year}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "serieskao": {
+                "id": "serieskao",
+                "name": "SeriesKao",
+                "channel": "serieskao",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlNlcmllc2thbyIsCiAgICAiY2hhbm5lbCI6ICJzZXJpZXNrYW8iLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdUGVsw61jdWxhcyBwb3IgZ8OpbmVyb3MsIGHDsW8uIFNlcmllcyBwb3IgR8OpbmVyb3MuIiwKICAgICJzZWFyY2hfdHlwZSI6ICJtb3ZpZSIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXHNlcmllc2thby5qcGciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXNjYXIgcGVsw61jdWxhIC4uLlsvQ09MT1JdIgp9&title={en_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlNlcmllc0thbyIsCiAgICAiY2hhbm5lbCI6ICJzZXJpZXNrYW8iLAogICAgImV4dHJhIjogInR2c2hvd3MiLAogICAgImZhbmFydCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxBcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xcZmFuYXJ0LmpwZyIsCiAgICAiaW5mb0xhYmVscyI6IHt9LAogICAgInBsb3QiOiAiW0Nhc3RlbGxhbm8sIExhdGlubywgVm9zZV1bQ1JdW0NSXVBlbMOtY3VsYXMgcG9yIGfDqW5lcm9zLCBhw7FvLiBTZXJpZXMgcG9yIEfDqW5lcm9zLiIsCiAgICAic2VhcmNoX3R5cGUiOiAidHZzaG93IiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcc2VyaWVza2FvLmpwZyIsCiAgICAidGl0bGUiOiAiW0NPTE9SIGhvdHBpbmtdQnVzY2FyIHNlcmllIC4uLlsvQ09MT1JdIgp9&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "sololatino": {
+                "id": "sololatino",
+                "name": "SoloLatino",
+                "channel": "sololatino",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlNvbG9MYXRpbm8iLAogICAgImNoYW5uZWwiOiAic29sb2xhdGlubyIsCiAgICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdUGVsw61jdWxhcyBwb3IgZ8OpbmVyb3MgeSBhw7Fvcy4gU2VyaWVzIHBvciBHw6luZXJvcy4gUHVlZGUgcmVxdWVyaXIgZWwgdXNvIGRlIHByb3hpZXMgZW4gZnVuY2nDs24gZGVsIHBhw61zL29wZXJhZG9yYSBkZXNkZSBlbCBxdWUgc2UgYWNjZWRlLiIsCiAgICAic2VhcmNoX3R5cGUiOiJtb3ZpZSIsCiAgICAidGh1bWJuYWlsIjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxyZXNvdXJjZXNcXG1lZGlhXFxjaGFubmVsc1xcdGh1bWJcXHNvbG9sYXRpbm8uanBnIiwKICAgICJ0aXRsZSI6ICJbQ09MT1IgZGVlcHNreWJsdWVdQnVzY2FyIHBlbMOtY3VsYSAuLi5bL0NPTE9SXSJ9%3D&title={es-MX_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlNvbG9MYXRpbm8iLAogICAgImNoYW5uZWwiOiAic29sb2xhdGlubyIsCiAgICAiZXh0cmEiOiAidHZzaG93cyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlXVtDUl1bQ1JdUGVsw61jdWxhcyBwb3IgZ8OpbmVyb3MgeSBhw7Fvcy4gU2VyaWVzIHBvciBHw6luZXJvcy4gUHVlZGUgcmVxdWVyaXIgZWwgdXNvIGRlIHByb3hpZXMgZW4gZnVuY2nDs24gZGVsIHBhw61zL29wZXJhZG9yYSBkZXNkZSBkZWwgcnVzc28uIiwKICAgICJzZWFyY2hfdHlwZSI6ICJ0dnNob3ciLAogICAgInRodW1ibmFpbCI6ICJDOlxcVXNlcnNcXDAxeEtldmVuXFxhcHBEYXRhXFxSb2FtaW5nXFxLb2RpXFxhZGRvbnNcXHBsdWdpbi52aWRlby5iYWxhbmRyb1xccmVzb3VyY2VzXFxtZWRpYVxcY2hhbm5lbHNcXHRodW1iXFxzb2xvbGF0aW5vLmpwZyIsCiAgICAidGl0bGUiOiAiW0NPTE9SIGhvdHBpbmtdQnVzY2FyIHNlcmllIC4uLltvckk9MF0uLi5bL0NPTE9SXSJ9&showname={showname}&showyear={showyear}&season={season}&episode={episode}&title_es={es-ES_showname}&title_lat={es-MX_showname}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_showname}|{es-MX_showname}|{en_showname}|{original_name}|.+)",
+                        "season": "{season}",
+                        "episode": "{episode}"
+                    }
+                ]
+            },
+            "todocineclasico": {
+                "id": "todocineclasico",
+                "name": "TodoCineClasico",
+                "channel": "todocineclasico",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlRvZG9DaW5lQ2xhc2ljbyIsCiAgICAiY2hhbm5lbCI6ICJ0b2RvY2luZWNsYXNpY28iLAogICAgImV4dHJhIjogIm1vdmllcyIsCiAgICAiZmFuYXJ0IjogIkM6XFxVc2Vyc1xcMDF4S2V2ZW5cXEFwcERhdGFcXFJvYW1pbmdcXEtvZGlcXGFkZG9uc1xccGx1Z2luLnZpZGVvLmJhbGFuZHJvXFxmYW5hcnQuanBnIiwKICAgICJpbmZvTGFiZWxzIjoge30sCiAgICAicGxvdCI6ICJbQ2FzdGVsbGFubywgTGF0aW5vLCBWb3NlLCBWT11bQ1JdW0NSXVBlbMOtY3VsYXMgY2zDoXNpY2FzIHBvciBnw6luZXJvcy4iLAogICAgInNlYXJjaF90eXBlIjogIm1vdmllIiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcdG9kb2NpbmVjbGFzaWNvLmpwZyIsCiAgICAidGl0bGUiOiAiW0NPTE9SIGRlZXBza3libHVlXUJ1c2NhciBwZWzDrWN1bGEgLi4uWy9DT0xPUl0iCn0%3D&title={es-ES_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            },
+            "ultrapelis": {
+                "id": "ultrapelis",
+                "name": "UltraPelis",
+                "channel": "ultrapelis",
+                "engine": "balandro",
+                "movies": true,
+                "series": false,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": [
+                    "plugin://plugin.video.balandro.bridge.multi/?url=plugin://plugin.video.balandro/?ewogICAgImFjdGlvbiI6ICJzZWFyY2giLAogICAgImNhdGVnb3J5IjogIlVsdHJhUGVsaXMiLAogICAgImNoYW5uZWwiOiAidWx0cmFwZWxpcyIsCiAgICAiZXh0cmEiOiAibW92aWVzIiwKICAgICJmYW5hcnQiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXGZhbmFydC5qcGciLAogICAgImluZm9MYWJlbHMiOiB7fSwKICAgICJwbG90IjogIltDYXN0ZWxsYW5vLCBMYXRpbm8sIFZvc2VdW0NSXVtDUl1QZWzDrWN1bGFzIHBvciBnw6luZXJvcyB5IEHDsW8uIFB1ZWRlIHJlcXVlcmlyIGVsIHVzbyBkZSBwcm94aWVzIGVuIGZ1bmNpw7NuIGRlbCBwYcOtcy9vcGVyYWRvcmEgZGVzZGUgZWwgcXVlIHNlIGFjY2VkZS4iLAogICAgInNlYXJjaF90eXBlIjogIm1vdmllIiwKICAgICJ0aHVtYm5haWwiOiAiQzpcXFVzZXJzXFwwMXhLZXZlblxcQXBwRGF0YVxcUm9hbWluZ1xcS29kaVxcYWRkb25zXFxwbHVnaW4udmlkZW8uYmFsYW5kcm9cXHJlc291cmNlc1xcbWVkaWFcXGNoYW5uZWxzXFx0aHVtYlxcdWx0cmFwZWxpcy5qcGciLAogICAgInRpdGxlIjogIltDT0xPUiBkZWVwc2t5Ymx1ZV1CdXNjYXIgcGVsw61jdWxhIC4uLlsvQ09MT1JdIgp9&title={en_title}&year={year}&title_es={es-ES_title}&title_lat={es-MX_title}&tmdb={tmdb}&imdb={imdb}&tvdb={tvdb}&trakt={trakt}&plot={plot}&tagline={tagline}&director={director}&plot_lat={es-MX_plot}&plot_es={es-ES_plot}&tagline_lat={es-MX_tagline}&tagline_es={es-ES_tagline}",
+                    {
+                        "title": "(?i)^({es-ES_title}|{es-MX_title}|{en_title}|{originaltitle}|.+)",
+                        "year": "{year}"
+                    }
+                ],
+                "play_episode": null
+            }
+        }
+    }
+}
