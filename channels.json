@@ -883,6 +883,18 @@
                     }
                 ],
                 "play_episode": null
+            },
+            "kindor": {
+                "id": "kindor",
+                "name": "Kindor",
+                "channel": "kindor",
+                "engine": "balandro",
+                "movies": true,
+                "series": true,
+                "movie_disabled": false,
+                "series_disabled": false,
+                "play_movie": null,
+                "play_episode": null
             }
         }
     }
